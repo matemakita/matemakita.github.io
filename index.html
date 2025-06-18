@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta content='width=device-width, initial-scale=1.0' name='viewport'/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<title>OPAN</title>
+<style type='text/css'>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+width: 100vw;
+height: 100dvh;
+overflow: hidden;
+background-color: #0b0f19; /* Dark Background */
+font-family: system-ui, -apple-system, sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+}
+.bg-animation {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+z-index: 1;
+overflow: hidden;
+}
+.bg-animation::before {
+content: '';
+position: absolute;
+width: 100%;
+height: 100%;
+background-image:
+linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+background-size: 40px 40px;
+z-index: 2;
+}
+.glow-1 {
+position: absolute;
+width: 500px;
+height: 500px;
+background: radial-gradient(circle, rgba(56, 189, 248, 0.25) 0%, rgba(0, 0, 0, 0) 70%);
+top: -10%;
+left: 10%;
+border-radius: 50%;
+animation: float1 12s infinite alternate ease-in-out;
+}
+.glow-2 {
+position: absolute;
+width: 600px;
+height: 600px;
+background: radial-gradient(circle, rgba(139, 92, 246, 0.2) 0%, rgba(0, 0, 0, 0) 70%);
+bottom: -15%;
+right: 5%;
+border-radius: 50%;
+animation: float2 15s infinite alternate ease-in-out;
+}
+@keyframes float1 {
+0% {
+transform: translate(0, 0) scale(1);
+}
+100% {
+transform: translate(120px, 80px) scale(1.2);
+}
+}
+@keyframes float2 {
+0% {
+transform: translate(0, 0) scale(1);
+}
+100% {
+transform: translate(-100px, -90px) scale(1.15);
+}
+}
+.hero-container {
+position: relative;
+z-index: 3;
+text-align: center;
+padding: 2rem;
+max-width: 600px;
+}
+.badge {
+display: inline-block;
+padding: 6px 16px;
+background: rgba(56, 189, 248, 0.1);
+border: 1px solid rgba(56, 189, 248, 0.2);
+color: #38bdf8;
+border-radius: 20px;
+font-size: 0.85rem;
+font-weight: 500;
+margin-bottom: 1.5rem;
+backdrop-filter: blur(8px);
+}
+h1 {
+color: #f8fafc;
+font-size: 2.5rem;
+font-weight: 700;
+line-height: 1.2;
+margin-bottom: 1rem;
+letter-spacing: -0.02em;
+}
+p {
+color: #94a3b8;
+font-size: 1.1rem;
+line-height: 1.6;
+}
+</style>
+</head>
+<body>
+  <div class="bg-animation">
+    <div class="glow-1"></div>
+    <div class="glow-2"></div>
+  </div>
+
+  <div class="hero-container">
+    <div class="badge">🚧 Sedang Digarap</div>
+    <h1>Maaf ya, baru bisa nampilin ini... 🙏</h1>
+    <p>Untuk sementara, sesimpel ini dulu ya!</p>
+  </div>
+</body>
+</html>
